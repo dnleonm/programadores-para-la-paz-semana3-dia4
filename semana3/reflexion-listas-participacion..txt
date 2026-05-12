@@ -1,8 +1,8 @@
 Reflexión sobre listas y participación – Semana 3 Día 4
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: David Nicolás León Martínez
+Fecha: 11/05/2026
+Nombre de la rama: nicolas_leon
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -18,4 +18,4 @@ En tu respuesta menciona al menos dos de estas ideas:
 - confianza
 - lenguaje claro
 
-Respuesta:
+Respuesta: Organizar la información comunitaria en listas claras ayuda a que las personas entiendan mejor las propuestas, actividades y mensajes importantes. Esto mejora la participación ciudadana porque todos pueden acceder fácilmente a la información y hacer seguimiento a los procesos. Además, la claridad de la información fortalece la transparencia y genera más confianza dentro de la comunidad. También ayuda a prevenir la desinformación al tener datos organizados y revisables. Utilizar un lenguaje claro permite que más personas participen y comprendan los temas tratados. Una comunidad organizada puede tomar mejores decisiones y mantener una comunicación más responsable.

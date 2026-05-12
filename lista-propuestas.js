@@ -1,8 +1,9 @@
 const propuestas = [
-    "Mejorar la comunicación del barrio",
-    "Crear una campaña contra la desinformación",
+    "Mejorar el parque local",
+    "Crear campaña digital",
     "Organizar una jornada de convivencia",
-    "Publicar avisos comunitarios claros"
+    "Publicar avisos comunitarios claros",
+    "Crear talleres de comunicación responsable"
   ]
   console.log("Listado de propuestas comunitarias con for tradicional:")
 
